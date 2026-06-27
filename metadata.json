@@ -1,0 +1,6 @@
+{
+  "name": "Study Pace Tracker",
+  "description": "A comprehensive study log and pace tracker with daily timeline visualization, page pacing calculators, daily progress dashboard, and Google Drive sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
